@@ -3,439 +3,320 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="O site do Instituto Rede de Proteção está em construção. Entre em contato conosco pelo WhatsApp.">
 
-    <meta name="description" content="O Instituto Rede de Proteção no Pará atua na defesa dos usuários do SUS, proteção do consumidor e assistência social. Associe-se e fortaleça essa causa.">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "NGO",
-      "name": "Instituto Rede de Proteção",
-      "legalName": "Instituto dos Usuários do Sistema Único de Saúde, do Consumidor e de Assistência Social do Estado do Pará",
-      "url": "https://rede-protecao.github.io/rede_de_protecao-pa/",
-      "logo": "https://rede-protecao.github.io/rede_de_protecao-pa/assets/images/logo.png",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+55-91-92000-7320",
-        "contactType": "Atendimento ao associado"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Rua Senador Antônio Lemos, s/n",
-        "addressLocality": "Castanhal",
-        "addressRegion": "PA",
-        "addressCountry": "BR"
-      },
-      "sameAs": [
-        "https://www.instagram.com/rededeprotecaopa/"
-      ],
-      "description": "Organização dedicada à defesa dos usuários do SUS, proteção do consumidor e assistência social no estado do Pará.",
-      "foundingLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Castanhal",
-          "addressRegion": "PA"
+    <title>Em Construção | Instituto Rede de Proteção</title>
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+    <!-- Bootstrap 6.0.0-alpha.2 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --rp-navy: #071e3d;
+            --rp-blue: #0077e6;
+            --rp-cyan: #7dd3fc;
+            --rp-orange: #ff7a2f;
+            --rp-text-light: rgba(255, 255, 255, 0.92);
         }
-      }
-    }
-    </script>
 
-    <title>Rede de Proteção</title>
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">   
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+        body {
+            min-height: 100vh;
+            margin: 0;
+            background-color: #0b63ce;
+            background-image:
+                linear-gradient(125deg, #00a8e8 0%, #0077e6 45%, #0952b8 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow-x: hidden;
+            color: #ffffff;
+        }
+
+        /* Formas geométricas flat ao fundo */
+        .bg-shape-top-right {
+            position: fixed;
+            top: -120px;
+            right: -120px;
+            width: 540px;
+            height: 540px;
+            background: rgba(6, 59, 138, 0.36);
+            border-radius: 48px;
+            transform: rotate(22deg);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-shape-bottom-left {
+            position: fixed;
+            bottom: -140px;
+            left: -120px;
+            width: 480px;
+            height: 480px;
+            background: rgba(125, 211, 252, 0.22);
+            border-radius: 56px;
+            transform: rotate(-18deg);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .page-stage {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .brand-logo {
+            max-height: 44px;
+            width: auto;
+            background-color: #ffffff;
+            padding: 6px 12px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(4, 29, 71, 0.16);
+        }
+
+        .eyebrow-accent {
+            color: var(--rp-cyan);
+            font-style: italic;
+            font-weight: 600;
+            font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+            line-height: 1.15;
+            display: block;
+        }
+
+        .main-heading {
+            color: #ffffff !important;
+            font-weight: 800;
+            font-size: clamp(2.2rem, 4.2vw, 3.2rem);
+            line-height: 1.08;
+            letter-spacing: -0.02em;
+        }
+
+        .lead-copy {
+            color: var(--rp-text-light) !important;
+            font-size: 1rem;
+            line-height: 1.65;
+        }
+
+        .btn-pill-wpp {
+            background-color: #25D366;
+            border: none;
+            color: #ffffff !important;
+            font-weight: 600;
+            border-radius: 999px;
+            padding: 0.78rem 1.75rem;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22);
+            transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .btn-pill-wpp:hover,
+        .btn-pill-wpp:focus {
+            background-color: #1ebe5d;
+            color: #ffffff !important;
+            transform: translateY(-2px);
+            box-shadow: 0 16px 28px rgba(0, 0, 0, 0.28);
+        }
+
+        .contact-link {
+            color: #ffffff !important;
+            text-decoration: none;
+            font-size: 0.92rem;
+            opacity: 0.92;
+            transition: opacity 0.15s ease;
+        }
+
+        .contact-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .illustration-box svg {
+            width: 100%;
+            height: auto;
+            max-height: 410px;
+            display: block;
+            filter: drop-shadow(0 18px 34px rgba(4, 29, 71, 0.24));
+        }
+    </style>
 </head>
-<body>
-    <!-- Header -->
-    <header class="shadow-sm fixed-top">
-        <nav class="navbar navbar-expand-lg navbar-light">
-            <div class="container">
-                <a class="navbar-brand fw-bold text-primary" href="#home">
-                    <img id="logo" src="assets/images/Logo_azul-01.png" alt="logo rede de proteção">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="#home">Início</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#sobre">Sobre</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#servicos">Serviços</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contato">Contato</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body class="p-3 p-sm-4 p-md-5">
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="hero-overlay"></div>
-        <div class="container">
-            <div class="row align-items-center min-vh-100 py-5">
-                <div class="col-lg-8 mx-auto text-center">
-                    <div class="hero-content">
-                        <h1 class="display-4 fw-bold mb-4 text-white">INSTITUTO REDE DE PROTEÇÃO</h1>
-                        <p class="mb-4 text-white">Defendemos direitos. Fortalecemos a cidadania. Protegemos você.<br>Atuamos para garantir o acesso à justiça social, à defesa do consumidor e aos direitos dos usuários do SUS no Estado do Pará.</p>
-                        <div class="d-flex gap-3 flex-wrap justify-content-center">
-                            <a href="https://forms.gle/aygUwet7Z4uoM2WP7" target="_blank" class="btn btn-primary btn-lg">
-                                <i class="fas fa-handshake me-2"></i>Seja Associado
-                            </a>
-                            <a href="#sobre" class="btn btn-outline-light btn-lg">
-                                <i class="fas fa-info-circle me-2"></i>Conheça Nosso Trabalho
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="bg-shape-top-right"></div>
+    <div class="bg-shape-bottom-left"></div>
 
-    <!-- Associação Section -->
-    <section class="py-5" style="background: linear-gradient(135deg, #007AFF 0%, #5AC8FA 100%);">
-        <div class="container text-center">
-            <div class="row justify-content-center">
-                <div class="col-lg-10">
-                    <h2 class="h2 mb-4 text-white fw-bold">Seja Associado da Rede de Proteção!</h2>
-                    <p class="lead mb-4 text-white">Por apenas <strong>R$ 40,00 ao ano</strong>, você garante sua participação no Instituto e ainda tem acesso a diversos benefícios:</p>
-                    
-                    <div class="row mb-4 text-white">
-                        <div class="col-md-6 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-gavel fa-2x me-3"></i>
-                                <p class="mb-0 text-start">Orientação jurídica em casos relacionados à saúde e aos direitos do consumidor</p>
-                            </div>
-                        </div>
-                        <div class="col-md-6 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-graduation-cap fa-2x me-3"></i>
-                                <p class="mb-0 text-start">Cursos profissionalizantes para ampliar suas oportunidades no mercado de trabalho</p>
-                            </div>
-                        </div>
-                        <div class="col-md-6 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-chalkboard-teacher fa-2x me-3"></i>
-                                <p class="mb-0 text-start">Palestras e capacitações voltadas ao conhecimento, cidadania e qualificação</p>
-                            </div>
-                        </div>
-                        <div class="col-md-6 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-users fa-2x me-3"></i>
-                                <p class="mb-0 text-start">Participação em uma rede que defende seus direitos e fortalece a justiça social</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white p-4 rounded mb-4 text-dark">
-                        <h4 class="text-primary mb-2">Junte-se a nós!</h4>
-                        <p class="mb-0">Por apenas <strong>R$ 40,00 por ano</strong>, você transforma sua vida e ajuda a transformar a sociedade.</p>
-                    </div>
-                    
-                    <a href="https://forms.gle/aygUwet7Z4uoM2WP7" target="_blank" class="btn btn-light btn-lg shadow-lg">
-                        <i class="fas fa-handshake me-2"></i>Quero me Associar
+    <main class="container page-stage py-2" style="max-width: 1080px;">
+        <!-- Topo com Logotipo -->
+        <header class="mb-4 mb-lg-3">
+            <a href="#topo" class="d-inline-flex align-items-center text-decoration-none" aria-label="Instituto Rede de Proteção">
+                <img src="assets/images/Logo_azul-01.png" alt="Logo Instituto Rede de Proteção" class="brand-logo">
+            </a>
+        </header>
+
+        <!-- Conteúdo Principal em 2 Colunas -->
+        <div class="row align-items-center g-4 g-lg-5 py-2 py-lg-3">
+            <!-- Coluna Esquerda: Texto e Ação -->
+            <div class="col-12 lg:col-5">
+                <span class="eyebrow-accent">Site em</span>
+                <h1 class="main-heading mt-1 mb-3">Construção</h1>
+
+                <p class="lead-copy mb-4">
+                    Estamos renovando o portal do <strong>Instituto Rede de Proteção</strong> no Pará para aprimorar o atendimento aos usuários do SUS, consumidores e cidadãos. Precisa de ajuda ou quer se associar? Fale direto com nossa equipe pelo WhatsApp.
+                </p>
+
+                <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+                    <a href="https://wa.me/5591986012480?text=Ol%C3%A1!%20Vi%20que%20o%20site%20do%20Instituto%20Rede%20de%20Prote%C3%A7%C3%A3o%20est%C3%A1%20em%20constru%C3%A7%C3%A3o%20e%20gostaria%20de%20atendimento."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-pill-wpp d-inline-flex align-items-center gap-2">
+                        <i class="fab fa-whatsapp fa-lg"></i>
+                        <span>Chamar no WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="d-flex flex-wrap align-items-center gap-3 pt-1">
+                    <span class="small fw-semibold text-white">
+                        <i class="fas fa-phone-alt me-1"></i>(91) 8601-2480
+                    </span>
+                    <span class="text-white-50">•</span>
+                    <a href="https://www.instagram.com/rededeprotecaopa/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <i class="fab fa-instagram me-1"></i>@rededeprotecaopa
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Sobre Section -->
-    <section id="sobre" class="py-5 bg-light">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 mb-4">
-                    <img src="assets/images/placeholders/nossa-historia.jpg" 
-                         alt="Equipe do Instituto Rede de Proteção em reunião de planejamento em Castanhal, Pará." class="img-fluid rounded shadow">
-                </div>
-                <div class="col-lg-6">
-                    <h2 class="h1 mb-4">Quem Somos</h2>
-                    <p class="lead">A Rede de Proteção atua na defesa dos direitos fundamentais e no fortalecimento da cidadania no Estado do Pará.</p>
-                    
-                    <p>Seu foco está na proteção dos usuários do Sistema Único de Saúde (SUS), na defesa do consumidor e na promoção da assistência social, trabalhando de forma integrada para garantir dignidade, acesso a serviços de qualidade e justiça social.</p>
+            <!-- Coluna Direita: Ilustração Flat -->
+            <div class="col-12 lg:col-7">
+                <div class="illustration-box">
+                    <svg viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de equipe construindo o novo site">
+                        <!-- Sombra / Base da cena -->
+                        <ellipse cx="320" cy="378" rx="220" ry="14" fill="rgba(255, 255, 255, 0.22)"/>
 
-                    <p>A Rede de Proteção se posiciona como um elo ativo entre a sociedade e o poder público, ampliando a participação social, dando voz aos cidadãos e acompanhando a efetividade das políticas públicas.</p>
-                    
-                    <p><strong>Mais do que um canal de denúncias, é um espaço de acolhimento, escuta qualificada e construção coletiva de soluções, unindo saúde, consumo e assistência social em uma frente sólida de proteção de direitos.</strong></p>
-                    
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- Engrenagens decorativas de fundo -->
+                        <g fill="rgba(255, 255, 255, 0.28)">
+                            <circle cx="215" cy="120" r="34"/>
+                            <circle cx="215" cy="120" r="14" fill="#0B63CE"/>
+                            <rect x="209" y="76" width="12" height="14" rx="3"/>
+                            <rect x="209" y="150" width="12" height="14" rx="3"/>
+                            <rect x="171" y="114" width="14" height="12" rx="3"/>
+                            <rect x="245" y="114" width="14" height="12" rx="3"/>
 
-    <!-- Missão, Visão e Valores -->
-    <section class="py-5">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="h1">Nossos Pilares</h2>
-                <p class="lead">As finalidades que orientam nossa atuação</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="mb-3">
-                                <i class="fas fa-bullseye fa-4x text-primary"></i>
-                            </div>
-                            <h5 class="card-title text-primary">Missão</h5>
-                            <p class="card-text">Defender e fortalecer o Sistema Único de Saúde, representando os interesses da população e monitorando a qualidade dos serviços.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="mb-3">
-                                <i class="fas fa-eye fa-4x text-primary"></i>
-                            </div>
-                            <h5 class="card-title text-primary">Parcerias</h5>
-                            <p class="card-text">Buscar parcerias, convênios e contratos que ampliem os resultados de nossas ações em benefício da sociedade.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="mb-3">
-                                <i class="fas fa-gem fa-4x text-primary"></i>
-                            </div>
-                            <h5 class="card-title text-primary">Monitoramento</h5>
-                            <p class="card-text">Monitorar e avaliar os serviços de saúde, tanto nas unidades públicas quanto nas conveniadas ao SUS.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                            <circle cx="282" cy="84" r="22"/>
+                            <circle cx="282" cy="84" r="9" fill="#0B63CE"/>
+                        </g>
 
-    <!-- Serviços Section -->
-    <section id="servicos" class="py-5 bg-light">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="h1">Áreas de Atuação</h2>
-                <p class="lead">Conheça como atuamos em defesa dos seus direitos</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6">
-                    <div class="service-card text-center">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-hospital fa-4x text-primary"></i>
-                        </div>
-                        <h5>Defesa do SUS</h5>
-                        <p class="text-muted">Representamos os interesses da população, monitoramos e avaliamos a qualidade dos serviços de saúde, sejam públicos ou conveniados, e atuamos pelo fortalecimento do Sistema Único de Saúde.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="service-card text-center">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-shield-alt fa-4x text-primary"></i>
-                        </div>
-                        <h5>Proteção do Consumidor</h5>
-                        <p class="text-muted">Acompanhamos a qualidade dos serviços e produtos, assegurando respeito, transparência e direitos aos cidadãos.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="service-card text-center">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-heart fa-4x text-primary"></i>
-                        </div>
-                        <h5>Assistência Social</h5>
-                        <p class="text-muted">Promovemos ações voltadas às comunidades e pessoas em situação de vulnerabilidade, construindo caminhos de acolhimento e inclusão.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="service-card text-center">
-                        <div class="service-icon mb-3">
-                            <i class="fas fa-users fa-4x text-primary"></i>
-                        </div>
-                        <h5>Participação Social</h5>
-                        <p class="text-muted">Promovemos espaços de participação, acolhimento e transformação social, fortalecendo a cidadania e a democracia participativa.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- Planta minimalista à esquerda -->
+                        <path d="M168 374 C162 330, 142 302, 128 286 C152 292, 168 312, 174 342" fill="#BAE6FD"/>
+                        <path d="M174 374 C176 322, 176 286, 178 262 C188 288, 186 326, 180 374" fill="#7DD3FC"/>
+                        <path d="M180 374 C188 334, 206 310, 222 298 C206 320, 194 344, 186 374" fill="#38BDF8"/>
+                        <path d="M156 374 L198 374 L192 346 L162 346 Z" fill="#0F172A"/>
 
-    <!-- CTA Final -->
-    <section class="py-5" style="background: linear-gradient(135deg, #28a745 0%, #20c997 100%);">
-        <div class="container text-center">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <h2 class="h2 mb-4 text-white fw-bold">Faça Parte da Transformação Social</h2>
-                    <p class="lead mb-4 text-white">Junte-se à Rede de Proteção e seja parte ativa na construção de uma sociedade mais justa, onde os direitos são respeitados e a cidadania é fortalecida.</p>
-                    
-                    <div class="bg-white p-4 rounded mb-4 text-dark">
-                        <h4 class="text-primary mb-3">Benefícios da Associação:</h4>
-                        <div class="row">
-                            <div class="col-md-6 mb-2">
-                                <i class="fas fa-check text-success me-2"></i>
-                                <span>Orientação jurídica especializada</span>
-                            </div>
-                            <div class="col-md-6 mb-2">
-                                <i class="fas fa-check text-success me-2"></i>
-                                <span>Cursos profissionalizantes</span>
-                            </div>
-                            <div class="col-md-6 mb-2">
-                                <i class="fas fa-check text-success me-2"></i>
-                                <span>Palestras e capacitações</span>
-                            </div>
-                            <div class="col-md-6 mb-2">
-                                <i class="fas fa-check text-success me-2"></i>
-                                <span>Participação em rede social ativa</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="mb-4">
-                        <h3 class="text-white mb-2">Apenas R$ 40,00 por ano</h3>
-                        <p class="text-white mb-0">Investimento mínimo para máximo impacto social</p>
-                    </div>
-                    
-                    <a href="https://forms.gle/aygUwet7Z4uoM2WP7" target="_blank" class="btn btn-light btn-lg shadow-lg">
-                        <i class="fas fa-handshake me-2"></i>Quero me Associar
-                    </a>
+                        <!-- Monitor central -->
+                        <rect x="242" y="136" width="256" height="176" rx="14" fill="#1E293B"/>
+                        <rect x="252" y="146" width="236" height="150" rx="8" fill="#F8FAFC"/>
+                        <!-- Barra superior do navegador -->
+                        <rect x="252" y="146" width="236" height="22" rx="8" fill="#E2E8F0"/>
+                        <circle cx="266" cy="157" r="3.5" fill="#94A3B8"/>
+                        <circle cx="277" cy="157" r="3.5" fill="#94A3B8"/>
+                        <circle cx="288" cy="157" r="3.5" fill="#94A3B8"/>
+
+                        <!-- Blocos dentro da tela -->
+                        <rect x="266" y="180" width="108" height="102" rx="6" fill="#E0F2FE"/>
+                        <polygon points="266,282 266,225 315,192 374,235 374,282" fill="#38BDF8"/>
+                        <polygon points="308,282 345,232 374,254 374,282" fill="#0284C7"/>
+
+                        <rect x="384" y="180" width="90" height="54" rx="6" fill="#0EA5E9"/>
+                        <!-- Ícone de código </> -->
+                        <path d="M414 200 L404 207 L414 214" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M444 200 L454 207 L444 214" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <line x1="433" y1="197" x2="425" y2="217" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+                        <rect x="384" y="242" width="90" height="40" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+                        <rect x="394" y="253" width="52" height="6" rx="3" fill="#93C5FD"/>
+                        <rect x="394" y="265" width="70" height="6" rx="3" fill="#CBD5E1"/>
+
+                        <!-- Suporte e base do monitor -->
+                        <rect x="348" y="312" width="44" height="38" fill="#334155"/>
+                        <rect x="322" y="348" width="96" height="10" rx="5" fill="#0F172A"/>
+
+                        <!-- Cone de sinalização no topo -->
+                        <path d="M468 136 L484 94 L500 136 Z" fill="#FF7A2F"/>
+                        <path d="M474 120 L494 120 L497 128 L471 128 Z" fill="#FFFFFF"/>
+                        <rect x="462" y="135" width="44" height="6" rx="3" fill="#EA580C"/>
+
+                        <!-- Pessoa sentada no topo do monitor -->
+                        <path d="M388 136 L402 104 L424 108 L412 136 Z" fill="#FF7A2F"/>
+                        <circle cx="416" cy="90" r="10" fill="#FDBA74"/>
+                        <path d="M406 88 C406 80, 426 80, 426 88 Z" fill="#FF7A2F"/>
+                        <!-- Pernas -->
+                        <path d="M402 106 L386 122 L382 146" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="376" y="145" width="12" height="5" rx="2.5" fill="#0F172A"/>
+                        <!-- Notebook -->
+                        <rect x="412" y="99" width="24" height="15" rx="2" fill="#1E293B"/>
+                        <line x1="408" y1="114" x2="438" y2="114" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+
+                        <!-- Pessoa pintando com rolo à esquerda do monitor -->
+                        <circle cx="286" cy="236" r="10" fill="#FDBA74"/>
+                        <path d="M276 234 C276 225, 296 225, 296 234 Z" fill="#FF7A2F"/>
+                        <rect x="276" y="248" width="20" height="44" rx="8" fill="#FF7A2F"/>
+                        <!-- Braço segurando o rolo -->
+                        <path d="M294 256 L316 238" stroke="#FDBA74" stroke-width="7" stroke-linecap="round"/>
+                        <!-- Rolo de pintura -->
+                        <rect x="312" y="222" width="22" height="10" rx="3" fill="#0284C7"/>
+                        <path d="M323 232 L323 240 L316 240" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Pernas -->
+                        <path d="M281 292 L277 368" stroke="#1D4ED8" stroke-width="8.5" stroke-linecap="round"/>
+                        <path d="M291 292 L296 368" stroke="#1E40AF" stroke-width="8.5" stroke-linecap="round"/>
+                        <rect x="271" y="366" width="14" height="6" rx="3" fill="#0F172A"/>
+                        <rect x="292" y="366" width="14" height="6" rx="3" fill="#0F172A"/>
+
+                        <!-- Cone no chão -->
+                        <path d="M226 374 L238 338 L250 374 Z" fill="#FF7A2F"/>
+                        <path d="M231 358 L245 358 L247 365 L229 365 Z" fill="#FFFFFF"/>
+                        <rect x="221" y="372" width="34" height="5" rx="2.5" fill="#EA580C"/>
+
+                        <!-- Placa de obra -->
+                        <rect x="424" y="336" width="54" height="24" rx="4" fill="#FFF7ED" stroke="#FF7A2F" stroke-width="2"/>
+                        <line x1="426" y1="342" x2="434" y2="336" stroke="#FF7A2F" stroke-width="2.5"/>
+                        <line x1="438" y1="342" x2="446" y2="336" stroke="#FF7A2F" stroke-width="2.5"/>
+                        <line x1="450" y1="342" x2="458" y2="336" stroke="#FF7A2F" stroke-width="2.5"/>
+                        <line x1="428" y1="360" x2="428" y2="376" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="474" y1="360" x2="474" y2="376" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+                        <!-- Pessoa segurando bloco azul à direita -->
+                        <circle cx="436" cy="248" r="10" fill="#FDBA74"/>
+                        <path d="M426 246 C426 237, 446 237, 446 246 Z" fill="#FF7A2F"/>
+                        <rect x="426" y="260" width="20" height="44" rx="8" fill="#FF7A2F"/>
+                        <path d="M431 292 L427 368" stroke="#1D4ED8" stroke-width="8.5" stroke-linecap="round"/>
+                        <path d="M441 292 L447 368" stroke="#1E40AF" stroke-width="8.5" stroke-linecap="round"/>
+                        <rect x="421" y="366" width="14" height="6" rx="3" fill="#0F172A"/>
+                        <rect x="443" y="366" width="14" height="6" rx="3" fill="#0F172A"/>
+
+                        <!-- Bloco flutuante / painel sendo encaixado -->
+                        <g transform="translate(418, 252) rotate(5)">
+                            <rect x="0" y="0" width="142" height="58" rx="8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2"/>
+                            <circle cx="24" cy="29" r="13" fill="#7DD3FC"/>
+                            <rect x="46" y="18" width="76" height="7" rx="3.5" fill="#E0F2FE"/>
+                            <rect x="46" y="31" width="54" height="6" rx="3" fill="#BAE6FD"/>
+                        </g>
+
+                        <!-- Pessoa ajoelhada ajustando o bloco -->
+                        <circle cx="526" cy="294" r="9.5" fill="#FDBA74"/>
+                        <path d="M517 292 C517 284, 535 284, 535 292 Z" fill="#FF7A2F"/>
+                        <path d="M518 306 L536 312 L526 344 L506 340 Z" fill="#FF7A2F"/>
+                        <path d="M514 314 L494 304" stroke="#FDBA74" stroke-width="7" stroke-linecap="round"/>
+                        <!-- Perna ajoelhada -->
+                        <path d="M508 342 L486 346 L486 370" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M522 344 L544 352 L560 370" stroke="#1E40AF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="480" y="369" width="14" height="5" rx="2.5" fill="#0F172A"/>
+                        <rect x="556" y="369" width="14" height="5" rx="2.5" fill="#0F172A"/>
+                    </svg>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
-    <!-- Contato Section -->
-    <section id="contato" class="py-5">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="h1">Entre em Contato</h2>
-                <p class="lead">Nossa equipe está pronta para orientar e apoiar você na defesa dos seus direitos</p>
-                <p class="text-muted">Oferecemos atendimento gratuito e especializado em direitos do consumidor, saúde pública e assistência social</p>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-info">
-                        <div class="row g-4">
-                            <div class="col-md-6">
-                                <div class="info-item text-center">
-                                    <div class="info-icon mb-3">
-                                        <i class="fas fa-map-marker-alt fa-3x text-primary"></i>
-                                    </div>
-                                    <h6>Endereço</h6>
-                                    <p class="text-muted mb-0">Rua Senador Antônio Lemos, s/n<br>Centro, Castanhal/PA</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="info-item text-center">
-                                    <div class="info-icon mb-3">
-                                        <i class="fas fa-phone fa-3x text-primary"></i>
-                                    </div>
-                                    <h6>Telefone</h6>
-                                    <p class="text-muted mb-0">(91) 92000-7320</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="info-item text-center">
-                                    <div class="info-icon mb-3">
-                                        <i class="fas fa-envelope fa-3x text-primary"></i>
-                                    </div>
-                                    <h6>E-mail</h6>
-                                    <p class="text-muted mb-0">rededeprotecaopa@gmail.com</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="info-item text-center">
-                                    <div class="info-icon mb-3">
-                                        <i class="fab fa-instagram fa-3x text-primary"></i>
-                                    </div>
-                                    <h6>Instagram</h6>
-                                    <a href="https://www.instagram.com/rededeprotecaopa/" class="text-decoration-none" target="_blank">@rededeprotecaopa</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="row mt-5">
-                <div class="col-lg-6">
-                    <div class="card border-0 shadow-sm h-100">
-                        <div class="card-body p-4">
-                            <h5 class="card-title text-primary mb-3">
-                                <i class="fas fa-clock me-2"></i>Horários de Atendimento
-                            </h5>
-                            <div class="row">
-                                <div class="col-6">
-                                    <p class="mb-2"><strong>Segunda a Sexta:</strong></p>
-                                    <p class="text-muted mb-3">8h00 às 17h00</p>
-                                    <p class="mb-2"><strong>Sábado:</strong></p>
-                                    <p class="text-muted mb-0">8h00 às 12h00</p>
-                                </div>
-                                <div class="col-6">
-                                    <p class="mb-2"><strong>Domingo:</strong></p>
-                                    <p class="text-muted mb-3">Fechado</p>
-                                    <p class="mb-2"><strong>Emergências:</strong></p>
-                                    <p class="text-muted mb-0">24h via WhatsApp</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-6">
-                    <div class="card border-0 shadow-sm h-100">
-                        <div class="card-body p-4">
-                            <h5 class="card-title text-primary mb-3">
-                                <i class="fas fa-info-circle me-2"></i>Como Podemos Ajudar
-                            </h5>
-                            <ul class="list-unstyled">
-                                <li class="mb-2">
-                                    <i class="fas fa-check text-primary me-2"></i>
-                                    Orientação sobre direitos do consumidor
-                                </li>
-                                <li class="mb-2">
-                                    <i class="fas fa-check text-primary me-2"></i>
-                                    Denúncias sobre serviços de saúde
-                                </li>
-                                <li class="mb-2">
-                                    <i class="fas fa-check text-primary me-2"></i>
-                                    Apoio em questões de assistência social
-                                </li>
-                                <li class="mb-2">
-                                    <i class="fas fa-check text-primary me-2"></i>
-                                    Participação em projetos sociais
-                                </li>
-                                <li class="mb-0">
-                                    <i class="fas fa-check text-primary me-2"></i>
-                                    Capacitação em controle social
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-4">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <h5 class="text-primary mb-2">Instituto Rede de Proteção</h5>
-                    <p class="mb-0 text-muted">Defendendo seus direitos desde 2000</p>
-                </div>
-                <div class="col-md-6 text-md-end">
-                    <p class="mb-0 text-muted">&copy; 2025 Instituto Rede de Proteção. Todos os direitos reservados.</p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/main.js"></script>
 </body>
 </html>
